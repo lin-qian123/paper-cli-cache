@@ -2,6 +2,8 @@
 
 Open literature-library repository managed by `paper-cli`.
 
+GitHub: <https://github.com/lin-qian123/paper-cli-cache>
+
 This repository is the paper-library companion to the local `paper-cli` project at `/Users/yuxiangzhang/Documents/program/paper-cli`. It is organized as an agent-readable research corpus: PDFs are imported as self-contained bundles, converted with MinerU, indexed by stable metadata, and then enriched with notes and structured extraction artifacts.
 
 ## Project Positioning
@@ -139,11 +141,16 @@ This repository is intended to become a public GitHub repository, but copyright 
 
 See `docs/publication-policy.md`.
 
+## License
+
+Original repository documentation, notes, templates, and curation metadata are released under CC BY 4.0 unless a file says otherwise. Third-party papers, PDFs, figures, and publisher-derived artifacts remain under their original licenses and must be reviewed before publication.
+
 ## Completed Progress
 
 - 2026-05-31: Initialized the library with `paper init`.
 - 2026-05-31: Added project-level agent instructions and public README.
 - 2026-05-31: Added taxonomy, workflow, curation, contract, publication, and note-template documentation.
+- 2026-05-31: Created and pushed the public GitHub repository.
 
 ## Next Steps
 

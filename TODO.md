@@ -14,7 +14,7 @@ The repository has been initialized as a `paper-cli` literature-library reposito
 - [x] Document agent workflow and quality gates.
 - [x] Document `paper-cli` bundle contracts relevant to this library.
 - [x] Add a reusable paper-note template.
-- [ ] Create the GitHub repository and push the initial public version.
+- [x] Create the GitHub repository and push the initial public version.
 - [ ] Import the first seed PDF corpus.
 - [ ] Run `paper convert --pending --dry-run --json`.
 - [ ] Convert the seed corpus with MinerU.
@@ -69,6 +69,8 @@ The repository has been initialized as a `paper-cli` literature-library reposito
   - `indexes/jobs.jsonl`
 
 - Added documentation so future agents can manage this repository according to the `paper-cli` bundle format rather than ad hoc file conventions.
+- Created public GitHub repository: <https://github.com/lin-qian123/paper-cli-cache>
+- Added a CC BY 4.0 license note for original repository docs/notes/metadata, with third-party paper material explicitly excluded unless separately licensed.
 
 ## Blockers And Watchpoints
 
@@ -76,4 +78,3 @@ The repository has been initialized as a `paper-cli` literature-library reposito
 - Public publishing of PDFs requires license review. Do not commit restricted PDFs by default.
 - AI repair and extraction require `PAPER_AI_*` provider configuration; keep secrets outside git.
 - MinerU conversion requires a valid local MinerU executable or `MINERU_API_KEY`, depending on selected backend.
-
