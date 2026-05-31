@@ -1,0 +1,33 @@
+schema_version: 1
+naming:
+  template: '{{if language == "zh"}}
+
+    {{ firstCreator suffix=" - " }}
+
+    {{elseif language == "zh-CN"}}
+
+    {{ firstCreator suffix=" - " }}
+
+    {{else}}
+
+    {{creators max="1" suffix=" et al. - "}}
+
+    {{ endif }}
+
+    {{ year suffix=" - " }}
+
+    {{ title truncate="100" }}'
+  duplicate_strategy: append-counter
+  sanitize:
+    max_length: 180
+    ascii_slug: false
+metadata:
+  default_mode: fast
+  language_detection: auto
+mineru:
+  executable: mineru
+  local_backend: null
+  local_jobs: auto
+  max_wait_seconds: null
+output:
+  json: false

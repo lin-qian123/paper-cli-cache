@@ -1,0 +1,23 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor files
+.DS_Store
+*.swp
+*.swo
+
+# Python/cache artifacts from local tooling
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Keep review before publishing heavy or restricted corpus files.
+# Uncomment these patterns if the public repo should publish metadata/docs only.
+# collections/**/original.pdf
+# inbox/**/original.pdf
+# collections/**/raw/
+# inbox/**/raw/
+# collections/**/images/
+# inbox/**/images/
